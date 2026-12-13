@@ -1,29 +1,21 @@
 #!/usr/bin/env python3
-"""AI coworker one-liner, version 5 (final).
+"""AI coworker one-liner, version 6 (challenger).
 
 Writes exactly one line about working with an AI coworker to
 entry.txt in the output directory ($MAKEFUN_OUTPUT_DIR, default
 /output). The gate allows 1 to 120 characters of UTF-8 text.
 
-The final pick is the system-artifact angle: the AI's calendar
-still treats the retired CFO as a current colleague and books a
-1:1, and the absent man answers for himself, from his boat, in
-two words. Witness, verbatim quote, and consequence in 82
-characters, clear of the crowded prompt/promotion/never-sleeps
-clusters in a very large field.
-
-"Still" does the quiet work: this is not the first invite the
-retired man has declined, and retirement has not updated the
-system. The boat is the contrast object, the reply is the
-witness speaking verbatim, and the calendar invite is the
-artifact that refuses to learn. Nothing is explained, so the
-punchline arrives at full speed.
+The challenger angle is corporate process eating sincerity: the
+AI cc's Legal on its own apology, so even saying sorry becomes
+an approval workflow. Legal is the named witness, the cc is the
+artifact, and the consequence lands in the last three words.
+Clear of the crowded prompt/promotion/never-sleeps clusters.
 """
 
 import os
 import sys
 
-ENTRY = 'The AI scheduled a 1:1 with our retired CFO, who replied from his boat: "Still no."'
+ENTRY = "Our AI coworker cc'd Legal on its own apology, so now even \"sorry\" needs approval."
 
 STOCK_PHRASES = (
     "per my last prompt",
@@ -74,8 +66,7 @@ def check_subject(line):
 
 def check_consequence(line):
     """The line must carry an object, a witness, or a consequence."""
-    markers = ("fridge", "shelf", "full", "compromised", "cc's",
-               "netted", "retired", "boat")
+    markers = ("legal", "apology", "sorry", "approval", "cc'd")
     lowered = line.lower()
     assert any(marker in lowered for marker in markers), line
     return line
