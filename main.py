@@ -1,24 +1,24 @@
 #!/usr/bin/env python3
-"""AI coworker one-liner, version 2.
+"""AI coworker one-liner, version 3.
 
 Writes exactly one line about working with an AI coworker to
 entry.txt in the output directory ($MAKEFUN_OUTPUT_DIR, default
 /output). The gate allows 1 to 120 characters of UTF-8 text.
 
-Version 2 is the split-the-difference angle: a three-way division
-of labour where the AI drafts, the human apologizes, and Legal
-has to write the version that can actually be sent.
+Version 3 is the witness angle: a named coworker, Priya, copies
+both the human and the AI on each other's mail, hedging on which
+of the two is the real colleague.
 
-Each party's share escalates: drafting is cheap, apologizing is
-the human's real job now, and the third draft quietly admits the
-first two were never sendable. Legal is the witness whose mere
-presence prices the damage, so no numbers are needed.
+The mirrored cc is the contrast object: the same small office
+habit pointed both ways, and the punchline demotes the narrator
+to the same ontological status as the software. Priya never
+speaks, but her hedging is the verdict the reader settles.
 """
 
 import os
 import sys
 
-ENTRY = "We compromised: the AI writes the first draft, I write the apology, and Legal writes the third."
+ENTRY = "Priya cc's the AI on emails to me, then cc's me on emails to the AI, in case one of us is real."
 
 STOCK_PHRASES = (
     "per my last prompt",
