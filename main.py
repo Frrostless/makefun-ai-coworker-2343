@@ -1,24 +1,24 @@
 #!/usr/bin/env python3
-"""AI coworker one-liner, version 3.
+"""AI coworker one-liner, version 4.
 
 Writes exactly one line about working with an AI coworker to
 entry.txt in the output directory ($MAKEFUN_OUTPUT_DIR, default
 /output). The gate allows 1 to 120 characters of UTF-8 text.
 
-Version 3 is the witness angle: a named coworker, Priya, copies
-both the human and the AI on each other's mail, hedging on which
-of the two is the real colleague.
+Version 4 is the numbers-settle-a-bill angle: forty pages written
+in a minute, thirty-nine deleted over three hours, one page net.
+The arithmetic is the joke, and the reader can audit it.
 
-The mirrored cc is the contrast object: the same small office
-habit pointed both ways, and the punchline demotes the narrator
-to the same ontological status as the software. Priya never
-speaks, but her hedging is the verdict the reader settles.
+Every number has its counter-number: 40 against 39, a minute
+against 3 hours, and the spelled-out "one page" is the settled
+balance rather than a bare digit. "Together" makes it a coworker
+story instead of a complaint: the productivity is jointly owned.
 """
 
 import os
 import sys
 
-ENTRY = "Priya cc's the AI on emails to me, then cc's me on emails to the AI, in case one of us is real."
+ENTRY = "The AI wrote 40 pages in a minute; I spent 3 hours deleting 39, so together we netted one page."
 
 STOCK_PHRASES = (
     "per my last prompt",
