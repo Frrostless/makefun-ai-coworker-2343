@@ -1,26 +1,24 @@
 #!/usr/bin/env python3
-"""AI coworker one-liner, version 1.
+"""AI coworker one-liner, version 2.
 
 Writes exactly one line about working with an AI coworker to
 entry.txt in the output directory ($MAKEFUN_OUTPUT_DIR, default
 /output). The gate allows 1 to 120 characters of UTF-8 text.
 
-Version 1 is the physical-object angle: the office fridge keeps a
-labelled shelf for a coworker that does not eat, and the shelf is
-full anyway. A fresh workplace object with a visible consequence,
-kept short for a brevity-weighted judge.
+Version 2 is the split-the-difference angle: a three-way division
+of labour where the AI drafts, the human apologizes, and Legal
+has to write the version that can actually be sent.
 
-The joke needs no setup about prompts or models: the labelled
-shelf is the whole premise, "does not eat" is the contrast, and
-"the shelf is full" is the consequence somebody in that office
-keeps paying for. Three flat sentences, each shorter than the
-last, so the punchline lands as a deadpan inventory note.
+Each party's share escalates: drafting is cheap, apologizing is
+the human's real job now, and the third draft quietly admits the
+first two were never sendable. Legal is the witness whose mere
+presence prices the damage, so no numbers are needed.
 """
 
 import os
 import sys
 
-ENTRY = "The office fridge has a shelf labelled with the AI's name. It does not eat. The shelf is full."
+ENTRY = "We compromised: the AI writes the first draft, I write the apology, and Legal writes the third."
 
 STOCK_PHRASES = (
     "per my last prompt",
