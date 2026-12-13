@@ -1,24 +1,29 @@
 #!/usr/bin/env python3
-"""AI coworker one-liner, version 4.
+"""AI coworker one-liner, version 5 (final).
 
 Writes exactly one line about working with an AI coworker to
 entry.txt in the output directory ($MAKEFUN_OUTPUT_DIR, default
 /output). The gate allows 1 to 120 characters of UTF-8 text.
 
-Version 4 is the numbers-settle-a-bill angle: forty pages written
-in a minute, thirty-nine deleted over three hours, one page net.
-The arithmetic is the joke, and the reader can audit it.
+The final pick is the system-artifact angle: the AI's calendar
+still treats the retired CFO as a current colleague and books a
+1:1, and the absent man answers for himself, from his boat, in
+two words. Witness, verbatim quote, and consequence in 82
+characters, clear of the crowded prompt/promotion/never-sleeps
+clusters in a very large field.
 
-Every number has its counter-number: 40 against 39, a minute
-against 3 hours, and the spelled-out "one page" is the settled
-balance rather than a bare digit. "Together" makes it a coworker
-story instead of a complaint: the productivity is jointly owned.
+"Still" does the quiet work: this is not the first invite the
+retired man has declined, and retirement has not updated the
+system. The boat is the contrast object, the reply is the
+witness speaking verbatim, and the calendar invite is the
+artifact that refuses to learn. Nothing is explained, so the
+punchline arrives at full speed.
 """
 
 import os
 import sys
 
-ENTRY = "The AI wrote 40 pages in a minute; I spent 3 hours deleting 39, so together we netted one page."
+ENTRY = 'The AI scheduled a 1:1 with our retired CFO, who replied from his boat: "Still no."'
 
 STOCK_PHRASES = (
     "per my last prompt",
